@@ -1,0 +1,114 @@
+{
+  "tokenizer_cases": [
+    {
+      "id": "camel_and_snake",
+      "text": "HTTPServerConfig get_user_id_12345"
+    },
+    {
+      "id": "json_pretty",
+      "text": "{\n  \"model\": \"qwen2.5-coder\",\n  \"max_tokens\": 4096,\n  \"stream\": false\n}"
+    },
+    {
+      "id": "unicode_and_symbols",
+      "text": "Merhaba dünya! === Şehir: İstanbul 2026 ---"
+    },
+    {
+      "id": "whitespace_runs",
+      "text": "alpha   beta\t\tgamma\r\n\r\ndelta"
+    }
+  ],
+  "bloat_cases": [
+    {
+      "id": "bloated_prompt",
+      "text": "Please note that your task is to extract JSON.\nMake sure to follow the schema.\nMake sure to follow the schema.\nHere is the payload:\n{\n  \"user\": \"alice\",\n  \"role\": \"admin\",\n  \"active\": true\n}\nPlease note that you must always verify types."
+    },
+    {
+      "id": "lean_prompt",
+      "text": "Classify ticket priority into P0, P1, P2 and return {\"priority\":\"P1\"}."
+    }
+  ],
+  "rot_cases": [
+    {
+      "id": "half_window_clean",
+      "tokens_used": 16384,
+      "effective_window": 32768,
+      "distractor_ratio": 0.0
+    },
+    {
+      "id": "full_window_noisy",
+      "tokens_used": 32768,
+      "effective_window": 32768,
+      "distractor_ratio": 0.4
+    },
+    {
+      "id": "low_fill",
+      "tokens_used": 2048,
+      "effective_window": 32768,
+      "distractor_ratio": 0.1
+    }
+  ],
+  "cache_cases": [
+    {
+      "id": "perfect_hit_default",
+      "prefix_tokens": 8000,
+      "suffix_tokens": 500,
+      "output_tokens": 400,
+      "price_input_per_1m": 3.0,
+      "price_output_per_1m": 15.0,
+      "write_multiplier": 1.25,
+      "read_multiplier": 0.10,
+      "hit_rate": 1.0,
+      "calls_horizon": 50
+    },
+    {
+      "id": "partial_hit_80pct",
+      "prefix_tokens": 10000,
+      "suffix_tokens": 300,
+      "output_tokens": 250,
+      "price_input_per_1m": 2.5,
+      "price_output_per_1m": 10.0,
+      "write_multiplier": 1.25,
+      "read_multiplier": 0.10,
+      "hit_rate": 0.80,
+      "calls_horizon": 20
+    },
+    {
+      "id": "low_hit_unprofitable",
+      "prefix_tokens": 5000,
+      "suffix_tokens": 200,
+      "output_tokens": 200,
+      "price_input_per_1m": 3.0,
+      "price_output_per_1m": 15.0,
+      "write_multiplier": 1.50,
+      "read_multiplier": 0.20,
+      "hit_rate": 0.25,
+      "calls_horizon": 20
+    }
+  ],
+  "compression_cases": [
+    {
+      "id": "full_pipeline_prompt",
+      "text": "Always validate inputs.   Check types carefully.\nAlways validate inputs.   Check types carefully.\n\n\n\n```python\ndef keep_indent():\n    return   42\n```\n\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"billing_address\": {\n      \"type\": \"object\",\n      \"description\": \"Postal street address for billing\",\n      \"properties\": {\n        \"street\": {\"type\": \"string\"},\n        \"city\": {\"type\": \"string\"},\n        \"postal_code\": {\"type\": \"string\"}\n      },\n      \"required\": [\"street\", \"city\", \"postal_code\"]\n    },\n    \"shipping_address\": {\n      \"type\": \"object\",\n      \"description\": \"Postal street address for billing\",\n      \"properties\": {\n        \"street\": {\"type\": \"string\"},\n        \"city\": {\"type\": \"string\"},\n        \"postal_code\": {\"type\": \"string\"}\n      },\n      \"required\": [\"street\", \"city\", \"postal_code\"]\n    }\n  }\n}\n"
+    }
+  ],
+  "pareto_cases": [
+    {
+      "id": "rtx4060_8gb",
+      "host_vram_gib": 8.0,
+      "ctx_len": 8192,
+      "calls_per_month": 25000,
+      "avg_input_tokens": 2000,
+      "avg_output_tokens": 500,
+      "min_quality": 0.0
+    },
+    {
+      "id": "workstation_24gb",
+      "host_vram_gib": 24.0,
+      "ctx_len": 16384,
+      "calls_per_month": 100000,
+      "avg_input_tokens": 3000,
+      "avg_output_tokens": 600,
+      "min_quality": 0.80
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "token-ledger",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for token-ledger: deterministic offline tokenizer, prompt bloat, context-rot risk, cache economics, lossless compression, and Pareto routing",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc --noEmit && tsc",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "finops",
+    "llm",
+    "prompt-optimization",
+    "context-window",
+    "prompt-caching",
+    "ollama"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}

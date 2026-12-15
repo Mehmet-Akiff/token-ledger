@@ -1,0 +1,803 @@
+{
+  "tokenizer_cases": {
+    "camel_and_snake": {
+      "tokens": [
+        "HTTP",
+        "Serv",
+        "er",
+        "Conf",
+        "ig",
+        "get",
+        "_",
+        "user",
+        "_",
+        "id",
+        "_",
+        "123",
+        "45"
+      ],
+      "count": 13
+    },
+    "json_pretty": {
+      "tokens": [
+        "{",
+        "\n",
+        "  ",
+        "\"",
+        "mode",
+        "l",
+        "\"",
+        ":",
+        "\"",
+        "qwen",
+        "2",
+        ".",
+        "5",
+        "-",
+        "code",
+        "r",
+        "\"",
+        ",",
+        "\n",
+        "  ",
+        "\"",
+        "max",
+        "_",
+        "toke",
+        "ns",
+        "\"",
+        ":",
+        "409",
+        "6",
+        ",",
+        "\n",
+        "  ",
+        "\"",
+        "stre",
+        "am",
+        "\"",
+        ":",
+        "fals",
+        "e",
+        "\n",
+        "}"
+      ],
+      "count": 41
+    },
+    "unicode_and_symbols": {
+      "tokens": [
+        "Merh",
+        "aba",
+        "d",
+        "ü",
+        "nya",
+        "!",
+        "===",
+        "Ş",
+        "ehir",
+        ":",
+        "İ",
+        "stan",
+        "bul",
+        "202",
+        "6",
+        "---"
+      ],
+      "count": 16
+    },
+    "whitespace_runs": {
+      "tokens": [
+        "alph",
+        "a",
+        "   ",
+        "beta",
+        "\t\t",
+        "gamm",
+        "a",
+        "\n",
+        "\n",
+        "delt",
+        "a"
+      ],
+      "count": 11
+    }
+  },
+  "bloat_cases": {
+    "bloated_prompt": {
+      "total_tokens": 87,
+      "redundancy_ratio": 0.1351351351351351,
+      "boilerplate_ratio": 0.27586206896551724,
+      "duplication_ratio": 0.1,
+      "json_whitespace_waste_tokens": 7,
+      "bloat_score": 14.45386766076421
+    },
+    "lean_prompt": {
+      "total_tokens": 30,
+      "redundancy_ratio": 0.0,
+      "boilerplate_ratio": 0.0,
+      "duplication_ratio": 0.0,
+      "json_whitespace_waste_tokens": 0,
+      "bloat_score": 0.0
+    }
+  },
+  "rot_cases": {
+    "half_window_clean": {
+      "tokens_used": 16384,
+      "effective_window": 32768,
+      "window_fill": 0.5,
+      "distractor_ratio": 0.0,
+      "mean_recall": 0.8939339828220179,
+      "min_recall_mid": 0.8409009742330268,
+      "rot_risk": 0.10606601717798214,
+      "curve": [
+        {
+          "position_u": 0.0,
+          "recall": 1.0
+        },
+        {
+          "position_u": 0.05,
+          "recall": 0.9697711851042751
+        },
+        {
+          "position_u": 0.1,
+          "recall": 0.9427243507238896
+        },
+        {
+          "position_u": 0.15,
+          "recall": 0.9188594968588437
+        },
+        {
+          "position_u": 0.2,
+          "recall": 0.8981766235091372
+        },
+        {
+          "position_u": 0.25,
+          "recall": 0.8806757306747701
+        },
+        {
+          "position_u": 0.3,
+          "recall": 0.8663568183557425
+        },
+        {
+          "position_u": 0.35,
+          "recall": 0.8552198865520544
+        },
+        {
+          "position_u": 0.4,
+          "recall": 0.8472649352637057
+        },
+        {
+          "position_u": 0.45,
+          "recall": 0.8424919644906965
+        },
+        {
+          "position_u": 0.5,
+          "recall": 0.8409009742330268
+        },
+        {
+          "position_u": 0.55,
+          "recall": 0.8424919644906965
+        },
+        {
+          "position_u": 0.6,
+          "recall": 0.8472649352637057
+        },
+        {
+          "position_u": 0.65,
+          "recall": 0.8552198865520544
+        },
+        {
+          "position_u": 0.7,
+          "recall": 0.8663568183557425
+        },
+        {
+          "position_u": 0.75,
+          "recall": 0.8806757306747701
+        },
+        {
+          "position_u": 0.8,
+          "recall": 0.8981766235091372
+        },
+        {
+          "position_u": 0.85,
+          "recall": 0.9188594968588436
+        },
+        {
+          "position_u": 0.9,
+          "recall": 0.9427243507238896
+        },
+        {
+          "position_u": 0.95,
+          "recall": 0.9697711851042751
+        },
+        {
+          "position_u": 1.0,
+          "recall": 1.0
+        }
+      ]
+    },
+    "full_window_noisy": {
+      "tokens_used": 32768,
+      "effective_window": 32768,
+      "window_fill": 1.0,
+      "distractor_ratio": 0.4,
+      "mean_recall": 0.7,
+      "min_recall_mid": 0.55,
+      "rot_risk": 0.5445820258307293,
+      "curve": [
+        {
+          "position_u": 0.0,
+          "recall": 1.0
+        },
+        {
+          "position_u": 0.05,
+          "recall": 0.9145
+        },
+        {
+          "position_u": 0.1,
+          "recall": 0.838
+        },
+        {
+          "position_u": 0.15,
+          "recall": 0.7705
+        },
+        {
+          "position_u": 0.2,
+          "recall": 0.712
+        },
+        {
+          "position_u": 0.25,
+          "recall": 0.6625
+        },
+        {
+          "position_u": 0.3,
+          "recall": 0.622
+        },
+        {
+          "position_u": 0.35,
+          "recall": 0.5905
+        },
+        {
+          "position_u": 0.4,
+          "recall": 0.568
+        },
+        {
+          "position_u": 0.45,
+          "recall": 0.5545
+        },
+        {
+          "position_u": 0.5,
+          "recall": 0.55
+        },
+        {
+          "position_u": 0.55,
+          "recall": 0.5545
+        },
+        {
+          "position_u": 0.6,
+          "recall": 0.568
+        },
+        {
+          "position_u": 0.65,
+          "recall": 0.5905
+        },
+        {
+          "position_u": 0.7,
+          "recall": 0.6219999999999999
+        },
+        {
+          "position_u": 0.75,
+          "recall": 0.6625
+        },
+        {
+          "position_u": 0.8,
+          "recall": 0.712
+        },
+        {
+          "position_u": 0.85,
+          "recall": 0.7705
+        },
+        {
+          "position_u": 0.9,
+          "recall": 0.8380000000000001
+        },
+        {
+          "position_u": 0.95,
+          "recall": 0.9144999999999999
+        },
+        {
+          "position_u": 1.0,
+          "recall": 1.0
+        }
+      ]
+    },
+    "low_fill": {
+      "tokens_used": 2048,
+      "effective_window": 32768,
+      "window_fill": 0.0625,
+      "distractor_ratio": 0.1,
+      "mean_recall": 0.9953125,
+      "min_recall_mid": 0.99296875,
+      "rot_risk": 0.0954011227613987,
+      "curve": [
+        {
+          "position_u": 0.0,
+          "recall": 1.0
+        },
+        {
+          "position_u": 0.05,
+          "recall": 0.9986640625
+        },
+        {
+          "position_u": 0.1,
+          "recall": 0.99746875
+        },
+        {
+          "position_u": 0.15,
+          "recall": 0.9964140625
+        },
+        {
+          "position_u": 0.2,
+          "recall": 0.9955
+        },
+        {
+          "position_u": 0.25,
+          "recall": 0.9947265625
+        },
+        {
+          "position_u": 0.3,
+          "recall": 0.99409375
+        },
+        {
+          "position_u": 0.35,
+          "recall": 0.9936015625
+        },
+        {
+          "position_u": 0.4,
+          "recall": 0.99325
+        },
+        {
+          "position_u": 0.45,
+          "recall": 0.9930390625
+        },
+        {
+          "position_u": 0.5,
+          "recall": 0.99296875
+        },
+        {
+          "position_u": 0.55,
+          "recall": 0.9930390625
+        },
+        {
+          "position_u": 0.6,
+          "recall": 0.99325
+        },
+        {
+          "position_u": 0.65,
+          "recall": 0.9936015625
+        },
+        {
+          "position_u": 0.7,
+          "recall": 0.99409375
+        },
+        {
+          "position_u": 0.75,
+          "recall": 0.9947265625
+        },
+        {
+          "position_u": 0.8,
+          "recall": 0.9955
+        },
+        {
+          "position_u": 0.85,
+          "recall": 0.9964140625
+        },
+        {
+          "position_u": 0.9,
+          "recall": 0.99746875
+        },
+        {
+          "position_u": 0.95,
+          "recall": 0.9986640625
+        },
+        {
+          "position_u": 1.0,
+          "recall": 1.0
+        }
+      ]
+    }
+  },
+  "cache_cases": {
+    "perfect_hit_default": {
+      "prefix_tokens": 8000,
+      "suffix_tokens": 500,
+      "output_tokens": 400,
+      "price_input_per_1m": 3.0,
+      "price_output_per_1m": 15.0,
+      "write_multiplier": 1.25,
+      "read_multiplier": 0.1,
+      "hit_rate": 1.0,
+      "c_write": 0.0375,
+      "c_hit": 0.009899999999999999,
+      "c_base": 0.0315,
+      "expected_subsequent_cost": 0.009899999999999999,
+      "break_even_calls": 2,
+      "calls_horizon": 50,
+      "total_cached_cost": 0.5226,
+      "total_uncached_cost": 1.575,
+      "net_savings_usd": 1.0524,
+      "savings_ratio": 0.6681904761904762
+    },
+    "partial_hit_80pct": {
+      "prefix_tokens": 10000,
+      "suffix_tokens": 300,
+      "output_tokens": 250,
+      "price_input_per_1m": 2.5,
+      "price_output_per_1m": 10.0,
+      "write_multiplier": 1.25,
+      "read_multiplier": 0.1,
+      "hit_rate": 0.8,
+      "c_write": 0.0345,
+      "c_hit": 0.00575,
+      "c_base": 0.02825,
+      "expected_subsequent_cost": 0.0115,
+      "break_even_calls": 2,
+      "calls_horizon": 20,
+      "total_cached_cost": 0.253,
+      "total_uncached_cost": 0.5650000000000001,
+      "net_savings_usd": 0.31200000000000006,
+      "savings_ratio": 0.552212389380531
+    },
+    "low_hit_unprofitable": {
+      "prefix_tokens": 5000,
+      "suffix_tokens": 200,
+      "output_tokens": 200,
+      "price_input_per_1m": 3.0,
+      "price_output_per_1m": 15.0,
+      "write_multiplier": 1.5,
+      "read_multiplier": 0.2,
+      "hit_rate": 0.25,
+      "c_write": 0.0261,
+      "c_hit": 0.0066,
+      "c_base": 0.0186,
+      "expected_subsequent_cost": 0.021225,
+      "break_even_calls": null,
+      "calls_horizon": 20,
+      "total_cached_cost": 0.429375,
+      "total_uncached_cost": 0.372,
+      "net_savings_usd": -0.05737500000000001,
+      "savings_ratio": -0.15423387096774197
+    }
+  },
+  "compression_cases": {
+    "full_pipeline_prompt": {
+      "original_tokens": 379,
+      "compressed_tokens": 239,
+      "saved_tokens": 140,
+      "compression_ratio": 0.36939313984168864,
+      "passes": [
+        {
+          "name": "normalize_whitespace",
+          "before_tokens": 379,
+          "after_tokens": 375,
+          "saved_tokens": 4,
+          "applied": true
+        },
+        {
+          "name": "minify_json_blocks",
+          "before_tokens": 375,
+          "after_tokens": 312,
+          "saved_tokens": 63,
+          "applied": true
+        },
+        {
+          "name": "deduplicate_instructions",
+          "before_tokens": 312,
+          "after_tokens": 296,
+          "saved_tokens": 16,
+          "applied": true
+        },
+        {
+          "name": "fold_repeated_schemas",
+          "before_tokens": 296,
+          "after_tokens": 239,
+          "saved_tokens": 57,
+          "applied": true
+        }
+      ],
+      "compressed_text": "Always validate inputs. Check types carefully.\n\n```python\ndef keep_indent():\n    return   42\n```\n\n{\"type\":\"object\",\"properties\":{\"billing_address\":{\"$ref\":\"#/$defs/SchemaDef1\"},\"shipping_address\":{\"$ref\":\"#/$defs/SchemaDef1\"}},\"$defs\":{\"SchemaDef1\":{\"type\":\"object\",\"description\":\"Postal street address for billing\",\"properties\":{\"street\":{\"type\":\"string\"},\"city\":{\"type\":\"string\"},\"postal_code\":{\"type\":\"string\"}},\"required\":[\"street\",\"city\",\"postal_code\"]}}}\n"
+    }
+  },
+  "pareto_cases": {
+    "rtx4060_8gb": {
+      "host_vram_gib": 8.0,
+      "ctx_len": 8192,
+      "feasible_models": [
+        {
+          "name": "qwen2.5:3b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 2.5259082205593586,
+          "vram_feasible": true,
+          "monthly_cost_usd": 2.5,
+          "e2e_latency_ms": 190.0,
+          "quality_score": 0.71,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "qwen2.5-coder:7b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 5.23986104875803,
+          "vram_feasible": true,
+          "monthly_cost_usd": 4.0,
+          "e2e_latency_ms": 340.0,
+          "quality_score": 0.81,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "llama3.1:8b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 6.033852916210889,
+          "vram_feasible": true,
+          "monthly_cost_usd": 4.2,
+          "e2e_latency_ms": 370.0,
+          "quality_score": 0.8,
+          "is_pareto_optimal": false
+        },
+        {
+          "name": "gemini-2.5-flash",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 15.0,
+          "e2e_latency_ms": 420.0,
+          "quality_score": 0.89,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "gpt-4o-mini",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 15.0,
+          "e2e_latency_ms": 460.0,
+          "quality_score": 0.87,
+          "is_pareto_optimal": false
+        },
+        {
+          "name": "claude-3.5-haiku",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 90.0,
+          "e2e_latency_ms": 510.0,
+          "quality_score": 0.88,
+          "is_pareto_optimal": false
+        },
+        {
+          "name": "claude-3.7-sonnet",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 337.5,
+          "e2e_latency_ms": 920.0,
+          "quality_score": 0.96,
+          "is_pareto_optimal": true
+        }
+      ],
+      "infeasible_models": [
+        {
+          "name": "qwen2.5:14b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 10.339353371411562,
+          "vram_feasible": false,
+          "monthly_cost_usd": 6.5,
+          "e2e_latency_ms": 680.0,
+          "quality_score": 0.86,
+          "is_pareto_optimal": false
+        },
+        {
+          "name": "qwen2.5:32b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 20.99676482379436,
+          "vram_feasible": false,
+          "monthly_cost_usd": 10.0,
+          "e2e_latency_ms": 1450.0,
+          "quality_score": 0.9,
+          "is_pareto_optimal": false
+        }
+      ],
+      "pareto_frontier": [
+        {
+          "name": "qwen2.5:3b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 2.5259082205593586,
+          "vram_feasible": true,
+          "monthly_cost_usd": 2.5,
+          "e2e_latency_ms": 190.0,
+          "quality_score": 0.71,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "qwen2.5-coder:7b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 5.23986104875803,
+          "vram_feasible": true,
+          "monthly_cost_usd": 4.0,
+          "e2e_latency_ms": 340.0,
+          "quality_score": 0.81,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "gemini-2.5-flash",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 15.0,
+          "e2e_latency_ms": 420.0,
+          "quality_score": 0.89,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "claude-3.7-sonnet",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 337.5,
+          "e2e_latency_ms": 920.0,
+          "quality_score": 0.96,
+          "is_pareto_optimal": true
+        }
+      ]
+    },
+    "workstation_24gb": {
+      "host_vram_gib": 24.0,
+      "ctx_len": 16384,
+      "feasible_models": [
+        {
+          "name": "qwen2.5-coder:7b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 5.67736104875803,
+          "vram_feasible": true,
+          "monthly_cost_usd": 4.0,
+          "e2e_latency_ms": 340.0,
+          "quality_score": 0.81,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "llama3.1:8b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 7.033852916210889,
+          "vram_feasible": true,
+          "monthly_cost_usd": 4.2,
+          "e2e_latency_ms": 370.0,
+          "quality_score": 0.8,
+          "is_pareto_optimal": false
+        },
+        {
+          "name": "qwen2.5:14b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 11.839353371411562,
+          "vram_feasible": true,
+          "monthly_cost_usd": 6.5,
+          "e2e_latency_ms": 680.0,
+          "quality_score": 0.86,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "qwen2.5:32b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 22.99676482379436,
+          "vram_feasible": true,
+          "monthly_cost_usd": 10.0,
+          "e2e_latency_ms": 1450.0,
+          "quality_score": 0.9,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "gemini-2.5-flash",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 81.0,
+          "e2e_latency_ms": 420.0,
+          "quality_score": 0.89,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "gpt-4o-mini",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 81.0,
+          "e2e_latency_ms": 460.0,
+          "quality_score": 0.87,
+          "is_pareto_optimal": false
+        },
+        {
+          "name": "claude-3.5-haiku",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 480.0,
+          "e2e_latency_ms": 510.0,
+          "quality_score": 0.88,
+          "is_pareto_optimal": false
+        },
+        {
+          "name": "claude-3.7-sonnet",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 1800.0,
+          "e2e_latency_ms": 920.0,
+          "quality_score": 0.96,
+          "is_pareto_optimal": true
+        }
+      ],
+      "infeasible_models": [
+        {
+          "name": "qwen2.5:3b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 2.8071582205593586,
+          "vram_feasible": false,
+          "monthly_cost_usd": 2.5,
+          "e2e_latency_ms": 190.0,
+          "quality_score": 0.71,
+          "is_pareto_optimal": false
+        }
+      ],
+      "pareto_frontier": [
+        {
+          "name": "qwen2.5-coder:7b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 5.67736104875803,
+          "vram_feasible": true,
+          "monthly_cost_usd": 4.0,
+          "e2e_latency_ms": 340.0,
+          "quality_score": 0.81,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "qwen2.5:14b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 11.839353371411562,
+          "vram_feasible": true,
+          "monthly_cost_usd": 6.5,
+          "e2e_latency_ms": 680.0,
+          "quality_score": 0.86,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "qwen2.5:32b-q4_k_m",
+          "provider": "ollama",
+          "required_vram_gib": 22.99676482379436,
+          "vram_feasible": true,
+          "monthly_cost_usd": 10.0,
+          "e2e_latency_ms": 1450.0,
+          "quality_score": 0.9,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "gemini-2.5-flash",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 81.0,
+          "e2e_latency_ms": 420.0,
+          "quality_score": 0.89,
+          "is_pareto_optimal": true
+        },
+        {
+          "name": "claude-3.7-sonnet",
+          "provider": "cloud",
+          "required_vram_gib": 0.0,
+          "vram_feasible": true,
+          "monthly_cost_usd": 1800.0,
+          "e2e_latency_ms": 920.0,
+          "quality_score": 0.96,
+          "is_pareto_optimal": true
+        }
+      ]
+    }
+  }
+}
